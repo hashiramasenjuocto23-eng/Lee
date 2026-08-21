@@ -1,5 +1,4 @@
-How it works
-
+How it work
 Component
 Role
 
